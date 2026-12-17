@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ayafleet": {
+      "type": "http",
+      "url": "https://api.ayafleet.com/mcp"
+    }
+  }
+}
