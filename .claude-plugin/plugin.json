@@ -1,8 +1,8 @@
 {
   "name": "ayafleet",
   "displayName": "AyaFleet",
-  "version": "1.0.0",
-  "description": "Manage your own delivery fleet with AyaFleet: see today's routes and problems, get tomorrow ready, move stops after a breakdown, and check a delivery list. Every change waits for your confirmation. Checking a list needs no account.",
+  "version": "1.0.1",
+  "description": "Manage your own delivery fleet with AyaFleet: see today's routes and problems, get tomorrow ready, move stops after a breakdown, and check a delivery list. It can add, change and cancel orders, publish routes to drivers, delete draft routes, and add or deactivate drivers. Every change waits for your confirmation. Checking a list needs no account.",
   "author": { "name": "AyaFleet", "url": "https://ayafleet.com" },
   "homepage": "https://ayafleet.com/claude",
   "icon": ".claude-plugin/icon.png",

@@ -22,6 +22,26 @@ Claude also uses the skills on its own when you ask about your deliveries.
 Reading works on every AyaFleet plan. Changes need a plan with Claude, and the free trial includes them.
 Company settings, people, billing and driver codes stay in AyaFleet itself.
 
+## What the connector's tools can do
+
+**Read only:** routes and their stops, orders and their history, problems, arrival accuracy, and your depots,
+vehicles and drivers. Without an account: help articles, plans and prices, the trial link, and the check of a
+delivery list.
+
+**Change your company's data in AyaFleet, only after you confirm:**
+
+| Kind | What the tools do |
+| --- | --- |
+| Add | Add one order or up to 50 (`add_order`, `add_orders`), a driver (`add_driver`) or a vehicle (`add_vehicle`). Plan a day's orders as draft routes (`plan_day`), or create one draft route (`create_route`) |
+| Change | Add or remove a route's stops (`change_route_stops`), improve their order (`optimize_route`), move unfinished stops to another route (`move_stops`), and set a route's driver or vehicle (`assign_route`). Edit a driver or vehicle (`update_driver`, `update_vehicle`). Close a driver's incident (`resolve_incident`), and mark a customer's answer as handled (`handle_customer_answer`) |
+| Publish | Publish a route to its driver (`publish_route`), who can then see its stops in the driver app |
+| Delete or cancel | Delete a route that is not published (`delete_route`); its orders become unplanned again. Cancel an order (`cancel_order`); this cannot be undone |
+| Change access | Make a driver active or inactive (`update_driver`); an inactive driver is signed out of the driver app. Adding a driver creates a code for the driver app, and `share_route` creates a new link to a published route and stops the earlier one. You see the code or link in AyaFleet, not in Claude, and send it yourself |
+
+**Never:** the tools do not pay, charge or change your plan, and they send no emails or messages. If your company
+has turned on tracking emails, AyaFleet itself emails customers their tracking link when a driver starts a
+published route.
+
 ## You confirm every change
 
 Claude prepares a change and shows what it will do. Nothing is saved until you confirm it, in Claude or on the
