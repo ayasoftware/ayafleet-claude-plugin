@@ -7,6 +7,10 @@
   "homepage": "https://ayafleet.com/claude",
   "icon": ".claude-plugin/icon.png",
   "license": "MIT",
+  "repository": "https://github.com/ayasoftware/ayafleet-claude-plugin",
+  "documentationUrl": "https://ayafleet.com/claude",
+  "supportUrl": "https://ayafleet.com/contact",
   "privacyPolicyUrl": "https://ayafleet.com/privacy",
+  "termsOfServiceUrl": "https://ayafleet.com/terms",
   "keywords": ["delivery", "dispatch", "fleet", "routes", "drivers", "last mile", "logistics"]
 }
