@@ -27,6 +27,11 @@ sign in, then stop.
    - If the driver has no link or lost it, `share_route` prepares a new one. The earlier link stops working.
 6. Finish with what is ready and what still waits.
 
+When the person already says which orders go with which driver and vehicle, use `create_routes` instead
+of steps 3 to 5: one change for up to 20 routes, over one or several days, all saved or none. Set `publish`
+only when they asked for the routes to go to their drivers; they then confirm in AyaFleet, which shows each
+route's link to share. Give one driver or vehicle one route a day.
+
 For a smaller change, use `create_route` for one route, `change_route_stops` to add or remove orders,
 `optimize_route` for a better stop order, and `delete_route` for a draft nobody needs.
 
